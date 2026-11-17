@@ -1,4 +1,5 @@
 # ML Systems Engineering — Labs
+Budko Pavlo and Leonid Bohdanov
 
 ![Python](https://img.shields.io/badge/python-3.11.8-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.5.0-F7931E?logo=scikitlearn&logoColor=white)
