@@ -1,0 +1,26 @@
+# Single config object that drives the whole training run (Lab 6, task 1).
+seed: 42
+model: cnn
+data:
+  dir: ../data            # relative to lab06/; same folder as Lab 3
+  val_size: 5000          # 55000 train / 5000 val, as in Lab 3
+  train_subset: null      # null = all 55000 samples (use a small number for quick tests)
+  batch_size: 128
+  num_workers: 0
+train:
+  epochs: 5
+  optimizer: adam         # adam | sgd
+  lr: 0.001
+  momentum: 0.9           # used by sgd
+  weight_decay: 0.0
+  scheduler: none         # none | step | cosine | plateau
+  step_size: 3            # StepLR
+  gamma: 0.5              # StepLR / ReduceLROnPlateau factor
+  plateau_patience: 1
+  accum_steps: 1          # gradient accumulation (effective batch = batch_size * accum_steps)
+checkpoint:
+  dir: results/checkpoints
+  name: last.pt
+mlflow:
+  tracking_dir: mlruns    # relative to lab06/
+  experiment: lab06

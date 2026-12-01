@@ -1,0 +1,25 @@
+seed: 42
+model: cnn
+data:
+  dir: ../data
+  val_size: 5000
+  train_subset: null
+  batch_size: 128
+  num_workers: 0
+train:
+  epochs: 6
+  optimizer: adam
+  lr: 0.001
+  momentum: 0.9
+  weight_decay: 0.0
+  scheduler: cosine
+  step_size: 3
+  gamma: 0.5
+  plateau_patience: 1
+  accum_steps: 1
+checkpoint:
+  dir: results/checkpoints
+  name: last.pt
+mlflow:
+  tracking_dir: mlruns
+  experiment: lab06

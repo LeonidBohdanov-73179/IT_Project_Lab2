@@ -9,3 +9,7 @@ emissions.csv
 
 .idea/
 */.idea/
+
+# lab06 training checkpoints and temp files
+lab06/results/checkpoints/
+lab06/results/history_tmp.csv
