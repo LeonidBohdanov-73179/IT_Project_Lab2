@@ -1,0 +1,5 @@
+"lab07/results/checkpoints/`nlab07/results_quick/`nlab08/results_quick/`nlab08/results/*.onnx`nproject/data/`nproject/results/processed/"
+git add .gitignore lab07 lab08 project
+git status
+git commit -m "Add labs 7 and 8 and project baseline pipeline" -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" -m "Claude-Session: https://claude.ai/code/session_01Wqixo3uNAZ4tMBC5gzV5bq"
+git push

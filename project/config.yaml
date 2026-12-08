@@ -1,0 +1,21 @@
+# Config for the individual project: apartment fair-price estimation (Poland).
+seed: 42
+data:
+  raw_glob: data/raw/*.csv        # Kaggle "Apartment Prices in Poland": put the downloaded CSV file(s) here
+  target: price                   # asking price in PLN
+  id_col: id                      # listing id; used so the same listing never appears in two splits (set null if absent)
+  drop_cols: [id, source_file]    # columns that are not model features
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+cleaning:
+  min_price: 10000                # rows with price <= 0 or below this are treated as invalid
+  min_area: 10                    # m2; used only if a column named squareMeters exists
+paths:
+  processed: results/processed
+  results: results
+model:
+  name: hist_gradient_boosting
+  max_iter: 300
+  learning_rate: 0.1

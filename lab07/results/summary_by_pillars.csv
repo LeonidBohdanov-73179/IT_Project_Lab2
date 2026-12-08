@@ -1,0 +1,7 @@
+variant,DATA: training data,MODEL: params,MODEL: non-zero params,MODEL: size (KB),COMPUTE: MACs (dense),COMPUTE: latency batch 1 (ms),COMPUTE: latency batch 128 (ms),ENERGY: training/fine-tune energy (kWh),test accuracy (%)
+baseline (oversized CNN),"55000 images, 8 epochs",1023082,1023082,3999.6,8380736.0,3.578,235.74,0.009416814252602863,91.83
+global unstructured pruning 90%,same data + 3 fine-tune epochs,1023082,103239,3999.6,8380736.0,3.44,229.38,0.0044392214186798,91.83
+layer-wise unstructured pruning 90%,same data + 3 fine-tune epochs,1023082,103240,3999.6,8380736.0,3.468,226.37,0.0041184000759341,88.83
+structured pruning 50% of filters,same data + 3 fine-tune epochs,492906,492906,1928.6,2388032.0,1.832,92.32,0.0017036494888943,91.54
+"student, no teacher (~106k params)","same data, 8 epochs",105866,105866,416.3,1117056.0,1.227,66.23,0.0011850304483854,90.62
+"student, distilled (T=4, alpha=0.5)","same data, 8 epochs + teacher soft labels",105866,105866,416.3,1117056.0,1.246,67.98,0.0011900068196096,90.18

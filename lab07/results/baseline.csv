@@ -1,0 +1,2 @@
+model,params,nonzero_params,val_acc,test_acc,size_kb,latency_b1_ms,latency_b128_ms,macs,epochs,train_time_s,train_energy_kwh
+baseline,1023082,1023082,0.9194,0.9183,3999.6171875,4.219299997203052,272.9197000153363,8380736,8,2082.22230829997,0.009416814252602863

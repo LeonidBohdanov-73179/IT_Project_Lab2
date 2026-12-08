@@ -1,0 +1,8 @@
+variant,backend,test_acc,size_kb,checkpoint,latency_b1_ms,latency_b128_ms
+baseline (fp32),-,0.9183,3999.6171875,baseline,3.6751500447280705,302.92934994213283
+baseline + static int8 (500 random images),fbgemm,0.9183,1027.740234375,baseline,3.2191500067710876,123.47180000506341
+pruned (fp32),-,0.9154,1928.6171875,structured_0.5,2.1153000416234136,127.96415004413575
+pruned + static int8 (500 random images),fbgemm,0.9142,507.927734375,structured_0.5,1.6405500355176628,74.92594997165725
+distilled (fp32),-,0.9024,416.3125,student_distilled_seed0,1.4510999899357557,99.5981500018388
+distilled + static int8 (500 random images),fbgemm,0.9017,113.1953125,student_distilled_seed0,2.307249989826232,61.32914999034256
+baseline + static int8 (calibrated on class 0 only),fbgemm,0.9168,1027.740234375,baseline,2.981600002385676,126.37429992901161

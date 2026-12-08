@@ -1,0 +1,2 @@
+   model  params  nonzero_params  val_acc  test_acc   size_kb  latency_b1_ms  latency_b128_ms    macs  epochs  train_time_s  train_energy_kwh
+baseline 1023082         1023082   0.9194    0.9183 3999.6172         4.2193         272.9197 8380736       8     2082.2223            0.0094

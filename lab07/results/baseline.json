@@ -1,0 +1,14 @@
+{
+  "model": "baseline",
+  "params": 1023082,
+  "nonzero_params": 1023082,
+  "val_acc": 0.9194,
+  "test_acc": 0.9183,
+  "size_kb": 3999.6171875,
+  "latency_b1_ms": 4.219299997203052,
+  "latency_b128_ms": 272.9197000153363,
+  "macs": 8380736,
+  "epochs": 8,
+  "train_time_s": 2082.22230829997,
+  "train_energy_kwh": 0.009416814252602863
+}

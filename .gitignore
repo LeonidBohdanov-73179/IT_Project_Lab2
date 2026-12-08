@@ -13,3 +13,9 @@ emissions.csv
 # lab06 training checkpoints and temp files
 lab06/results/checkpoints/
 lab06/results/history_tmp.csv
+lab07/results/checkpoints/
+lab07/results_quick/
+lab08/results_quick/
+lab08/results/*.onnx
+project/data/
+project/results/processed/

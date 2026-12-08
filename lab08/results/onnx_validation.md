@@ -1,0 +1,4 @@
+    model              checkpoint  max_abs_diff_vs_pytorch  within_1e-4  prediction_agreement  acc_first_1000_test (ONNX)  onnx_size_kb  pytorch_latency_b1_ms  onnxruntime_latency_b1_ms  onnxruntime_latency_b128_ms
+ baseline                baseline                9.537e-06         True                     1                       0.916          3998                  3.595                     0.9418                        137.6
+   pruned          structured_0.5                7.629e-06         True                     1                       0.924          1927                  2.345                     0.5844                        33.45
+distilled student_distilled_seed0                5.722e-06         True                     1                       0.909         415.1                  1.383                        0.2                        13.23
