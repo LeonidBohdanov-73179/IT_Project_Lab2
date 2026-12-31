@@ -1,0 +1,7 @@
+{
+  "cpu": "Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz",
+  "physical_cores": 2,
+  "logical_cores": 4,
+  "ram_gb": 25.6,
+  "platform": "Windows-10-10.0.19045-SP0"
+}

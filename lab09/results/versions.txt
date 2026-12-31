@@ -1,0 +1,11 @@
+python==3.11.8
+platform=Windows-10-10.0.19045-SP0
+processor=Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz
+
+numpy==1.26.4
+torch==2.3.1
+onnx==1.16.1
+onnxruntime==1.18.0
+codecarbon==2.4.2
+matplotlib==3.9.0
+pandas==2.2.2

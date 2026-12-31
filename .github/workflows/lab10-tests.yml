@@ -1,0 +1,24 @@
+name: lab10-tests
+
+on:
+  push:
+  workflow_dispatch:
+    inputs:
+      min_acc:
+        description: "accuracy threshold for the regression test (set 0.95 to make the run fail)"
+        required: false
+        default: ""
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r lab10/requirements.txt
+      - run: pytest -v
+        working-directory: lab10
+        env:
+          MIN_ACC: ${{ inputs.min_acc }}

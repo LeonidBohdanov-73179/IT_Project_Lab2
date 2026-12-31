@@ -1,0 +1,12 @@
+normal traffic (test images 0-499)
+  2026-12-31T09:06:21+00:00 OK n=500 KS=0.035 p=0.585 PSI=0.016
+shifted traffic (images 500-999, brightness +0.15)
+  2026-12-31T09:06:23+00:00 ALERT drift n=500 KS=0.432 p=5.77e-81 PSI=2.325
+first request log lines:
+  {"time": "2026-12-31T09:06:20.596+00:00", "input_hash": "47e4dcdf18c1beb6", "prediction": 9, "confidence": 0.99956, "latency_ms": 0.76, "input_mean": -0.33613}
+  {"time": "2026-12-31T09:06:20.599+00:00", "input_hash": "0d716a1638379190", "prediction": 2, "confidence": 1.0, "latency_ms": 0.567, "input_mean": 0.62088}
+  {"time": "2026-12-31T09:06:20.602+00:00", "input_hash": "46f3cba8855d7249", "prediction": 1, "confidence": 1.0, "latency_ms": 0.442, "input_mean": -0.08016}
+first shifted request log lines:
+  {"time": "2026-12-31T09:06:21.954+00:00", "input_hash": "34bedcf108857ebe", "prediction": 2, "confidence": 0.98986, "latency_ms": 0.746, "input_mean": 0.56872}
+  {"time": "2026-12-31T09:06:21.957+00:00", "input_hash": "c4cf4a45745097f4", "prediction": 0, "confidence": 0.94764, "latency_ms": 0.521, "input_mean": 0.79502}
+  {"time": "2026-12-31T09:06:21.960+00:00", "input_hash": "5d05c45d7bd65017", "prediction": 5, "confidence": 0.99971, "latency_ms": 0.714, "input_mean": 0.399}

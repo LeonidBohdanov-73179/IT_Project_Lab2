@@ -1,0 +1,7 @@
+{
+  "country": "POL",
+  "kgCO2_per_kWh": 0.633228,
+  "cpu_power_W": 7.5,
+  "ram_power_W": 8.933575630187988,
+  "cpu_model_seen_by_codecarbon": "Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz"
+}
